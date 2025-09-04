@@ -75,8 +75,7 @@ root
 /root/ez-api
 ```
 
-<img width="1180" height="596" alt="添加进程守护" src="https://github.com/user-attachments/assets/2553b171-7d10-4688-8754-baf39bbc2617" />
-
+<img width="1180" height="599" alt="image_2025-09-04_10-49-17" src="https://github.com/user-attachments/assets/bbb5335d-0a29-4ef4-bc27-f6fbb4b1914c" />
 ---
 
 ### 4. 宝塔反向代理
