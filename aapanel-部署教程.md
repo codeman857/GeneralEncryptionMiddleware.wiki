@@ -94,7 +94,7 @@ Target URL: http://127.0.0.1:3939
 
 ---
 
-### 5. 修改前端配置 `/src/config/index.js`
+### 5.1 【EZ主题】修改前端配置 `/src/config/index.js`
 
 ```js
 API_MIDDLEWARE_URL: "https://ez.api"
@@ -104,6 +104,10 @@ API_MIDDLEWARE_KEY: "4c6f8e5f9467dc71"
 <img width="1095" height="330" alt="修改前端配置文件" src="https://github.com/user-attachments/assets/2e7891a4-63d8-49b2-b927-56c2cfe4b485" />
 
 ---
+
+### 5.2 Atlas 客户端oss配置
+<img width="1878" height="724" alt="image" src="https://github.com/user-attachments/assets/fcb3c4d3-8b58-4da7-a016-cb0ca756fa46" />
+
 
 ## 二、进阶高手：自行编译
 
