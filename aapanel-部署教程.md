@@ -129,8 +129,8 @@ go version
 ### 2. 下载并编译
 
 ```bash
-git clone https://github.com/codeman857/EZ-Encrypt-Middleware.git
-cd EZ-Encrypt-Middleware/
+git clone https://github.com/codeman857/GeneralEncryptionMiddleware.git
+cd GeneralEncryptionMiddleware/
 GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -o ez-api
 chmod 777 ez-api
 ```
