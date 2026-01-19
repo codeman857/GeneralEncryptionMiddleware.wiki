@@ -11,7 +11,7 @@
 
 ### 1. 下载 Release 产物 (以 AMD64 为例)
 
-[去下载](https://github.com/codeman857/EZ-Encrypt-Middleware/releases)
+[去下载](https://github.com/codeman857/GeneralEncryptionMiddleware/releases)
 
 ```bash
 # 切换到 root 目录
